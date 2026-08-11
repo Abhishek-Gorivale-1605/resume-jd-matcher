@@ -1,0 +1,23 @@
+# Environment & Secrets
+.env
+backend/.env
+*.env
+
+# Python Virtual Environments
+venv/
+backend/venv/
+env/
+ENV/
+
+# Python Cache & Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

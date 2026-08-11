@@ -87,7 +87,7 @@ def get_gap_analysis(resume_text: str, jd_chunk_scores: list[dict]) -> dict:
         contents=prompt,
     )
 
-    raw_text = response.text.strip()
+    raw_text = (response.text or "").strip()
 
     # Defensive parsing: even when we ask for pure JSON, models occasionally
     # wrap it in ```json fences. Strip those before parsing.
