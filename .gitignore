@@ -6,6 +6,7 @@ backend/.env
 # Python Virtual Environments
 venv/
 backend/venv/
+frontend/venv/
 env/
 ENV/
 
